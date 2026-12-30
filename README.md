@@ -10,7 +10,7 @@ I simplify complex products with AI and human judgement. I design and build digi
 |---|---|
 | [Patt](https://www.oppro.es/patt/) | A library of interface patterns that shows what to do when something fails. |
 | [DS Platform](https://www.oppro.es/ds/) | Generates the foundations of a design system from a brand's colour, logo and typography. |
-| [JobNow](https://www.oppro.es/jobnow/) | Brings design and product roles from several job boards into one place. |
+| TaskIt (in design, paused) | A concept for a mobile task manager with an assistant that helps keep your board up to date. |
 
 The code for these projects is private. The case studies explain the process and decisions.
 
