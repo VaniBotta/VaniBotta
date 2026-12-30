@@ -1,17 +1,43 @@
-# Vanina P. Botta
+# Hi, I'm Vanina Botta
 
-**Senior Product Designer · Design Systems Lead · AI Builder** — Madrid
+**Product Design Lead · Design Systems Lead · AI Product Builder**
 
-I simplify complex products with AI and human judgement. I design and build digital products, directing AI agents and reviewing what they deliver.
+Based in Madrid, Spain.
+
+I design and build digital products that simplify complex workflows. My background spans B2B SaaS, B2C platforms, design systems and product strategy. Today, I bring those disciplines together with AI-assisted development, automation and human-centred AI.
+
+## What I'm working on
+
+- **AI product workflows** — building multi-agent systems for discovery, design, development and quality assurance using Claude Code.
+- **Design systems engineering** — automating token audits, component documentation and design-to-development handoff with Figma and MCP.
+- **Product prototyping** — turning hypotheses into interactive, testable products with AI-assisted development.
+- **Responsible automation** — defining agent permissions, validation rules and human approval points.
 
 ## Selected projects
 
-| Project | What it does |
-|---|---|
-| [Patt](https://www.oppro.es/patt/) | A library of interface patterns that shows what to do when something fails. |
-| [DS Platform](https://www.oppro.es/ds/) | Generates the foundations of a design system from a brand's colour, logo and typography. |
-| TaskIt (in design, paused) | A concept for a mobile task manager with an assistant that helps keep your board up to date. |
+| Project | Focus |
+| --- | --- |
+| [Product Design & AI](https://www.vanibotta.es/ia/) | AI-assisted workflows for product discovery, UX auditing and design systems. |
+| [Patt](https://www.oppro.es/patt/) | Interface pattern library focused on usability, states and error handling. |
+| [DS Platform](https://www.oppro.es/ds/) | A tool that generates design system foundations from brand inputs. |
+| TaskIt | A task management product exploring AI-assisted organisation. Currently paused. |
 
-The code for these projects is private. The case studies explain the process and decisions.
+Some project repositories are private. Public case studies explain the product decisions, architecture and outcomes where available.
 
-[Portfolio](https://www.vanibotta.es/en/) · [LinkedIn](https://www.linkedin.com/in/vaninapbotta/)
+## Tools & methods
+
+**Product & Design:** Figma · Design Systems · Design Tokens · Accessibility · UX Research · Product Strategy · Agile
+
+**AI & Automation:** Claude Code · MCP · AI Agents · Agentic Workflows · Human-in-the-loop · Guardrails
+
+**Building & Learning:** HTML · CSS · JavaScript · Python · GitHub · GitHub Actions
+
+## My approach
+
+> AI proposes. I decide.
+
+I use AI to accelerate repetitive work and explore solutions while keeping product decisions, quality standards and final approvals in human hands.
+
+---
+
+[Portfolio](https://www.vanibotta.es/en/) · [LinkedIn](https://www.linkedin.com/in/vaninapbotta/) · [Oppro](https://www.oppro.es/)
